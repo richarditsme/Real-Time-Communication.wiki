@@ -1,1 +1,1 @@
-Welcome to the communication wiki!
+Welcome to the Real Time Communication wiki!
